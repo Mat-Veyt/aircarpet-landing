@@ -1,0 +1,26 @@
+# Исходники и референсы (не публикуются)
+Carpet.png
+*.psd
+*.ai
+*.fig
+*.sketch
+*.docx
+*.pdf
+
+# Архивы
+*.zip
+*.rar
+*.7z
+
+# Зависимости и секреты
+node_modules/
+.env
+.env.*
+
+# Конфиг съёмки скриншотов
+.capture.json
+
+# Служебные файлы
+*.log
+.DS_Store
+Thumbs.db
